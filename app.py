@@ -17,8 +17,8 @@ def gui_xe(bien_so, loai, gio_vao):
     return True
 
 def xem_bai_xe():
-    pass
-
+    for xe in bai_xe:
+        print(f"Biển số: {xe['bien_so']} - Loại xe: {xe['loai']} - Giờ vào: {xe['gio_vao']}")
 
 def lay_xe(bien_so, gio_ra):
     pass
