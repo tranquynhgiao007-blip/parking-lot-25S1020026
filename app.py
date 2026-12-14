@@ -21,7 +21,12 @@ def xem_bai_xe():
         print(f"Biển số: {xe['bien_so']} - Loại xe: {xe['loai']} - Giờ vào: {xe['gio_vao']}")
     return SUC_CHUA - len(bai_xe)
 def lay_xe(bien_so, gio_ra):
-    pass
+    for xe in bai_xe:
+        if xe["bien_so"] == bien_so:
+            so_gio = max(0, gio_ra - xe["gio_vao"])
+            tong_tien = GIA_CO_BAN[xe["loai"]] + so_gio * PHI_MOI_GIO
+            return tong_tien
+    return None
 
 
 if __name__ == "__main__":
